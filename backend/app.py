@@ -24,7 +24,7 @@ JWT_SECRET = os.environ["JWT_SECRET"]
 sb = create_client(os.environ["SUPABASE_URL"], os.environ["SUPABASE_KEY"])
 
 app = Flask(__name__)
-CORS(app, origins=[os.getenv("FRONTEND_ORIGIN", "http://localhost:5173")])
+CORS(app, origins=[os.getenv("FRONTEND_ORIGIN", "https://bookmyroom.vercel.app")])
 
 
 # ---------------------------------------------------------------- helpers

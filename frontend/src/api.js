@@ -1,4 +1,4 @@
-const API = import.meta.env.VITE_API_URL || "http://127.0.0.1:5000/api";
+const API = "https://bookmyroom-backend-d94o.onrender.com";
 
 export const ROOMS = ["401", "115", "501", "502", "410", "413"];
 export const MIN_DAYS_AHEAD = 2;
